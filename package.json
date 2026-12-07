@@ -1,6 +1,6 @@
 {
   "name": "dsh-store-inspection",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "门店巡店报告生成 — 预先定义检查项与拍照要求，店长按项上传照片，自动归类问题、生成整改任务（责任人/截止时间），输出可打印可转发的巡店报告。纯本地，不做 AI 识图。",
   "author": "liuhange789",
   "license": "MIT",
