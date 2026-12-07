@@ -1,0 +1,63 @@
+{
+  "name": "dsh-store-inspection",
+  "version": "1.0.0",
+  "description": "门店巡店报告生成 — 预先定义检查项与拍照要求，店长按项上传照片，自动归类问题、生成整改任务（责任人/截止时间），输出可打印可转发的巡店报告。纯本地，不做 AI 识图。",
+  "author": "liuhange789",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/liuhange789/dsh-store-inspection.git"
+  },
+  "homepage": "https://github.com/liuhange789/dsh-store-inspection",
+  "bugs": {
+    "url": "https://github.com/liuhange789/dsh-store-inspection/issues"
+  },
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/**/*.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.19.0",
+    "dsh": ">=0.2.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": []
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=1 test/*.test.js",
+    "pack:check": "npm pack --dry-run"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "dsh",
+    "store",
+    "inspection",
+    "retail",
+    "checklist",
+    "photo",
+    "本地",
+    "巡店",
+    "门店",
+    "检查表",
+    "整改",
+    "照片存档"
+  ]
+}
